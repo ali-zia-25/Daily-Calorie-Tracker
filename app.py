@@ -30,7 +30,7 @@ from groq import Groq
 # ---------------------------------------------------------------------
 
 st.set_page_config(
-    page_title="Calorie & Nutrition Tracker",
+    page_title="Calorie and Nutrition Tracker",
     page_icon="🥗",
     layout="wide",
 )
