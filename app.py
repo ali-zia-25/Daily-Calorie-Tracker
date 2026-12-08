@@ -200,7 +200,7 @@ def make_csv(entries):
 data = load_data()
 today_pk = datetime.now(timezone(timedelta(hours=5))).date()
 
-st.title("🥗 AI Calorie & Nutrition Tracker")
+st.title("🥗 Calorie & Nutrition Tracker")
 st.caption(
     "Track meals, nutrition estimates, water intake, and food history. "
     "Food values are approximate, not medical measurements."
